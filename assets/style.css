@@ -138,6 +138,8 @@ a:hover { color: #a06820; text-decoration: underline; }
   flex-wrap: wrap;
 }
 .article-card__date { font-size: 11px; color: #9a8e7c; letter-spacing: 0.04em; }
+.pub-line { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.pub-line__sep { color: #9a8e7c; font-size: 11px; }
 .article-card__excerpt {
   font-size: 15px;
   line-height: 1.7;
